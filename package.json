@@ -1,0 +1,41 @@
+{
+  "name": "likelog",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run src",
+    "build": "vite build",
+    "preview": "vite preview",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "dexie": "^4",
+    "dexie-react-hooks": "^4",
+    "lucide-react": "latest",
+    "react": "^19",
+    "react-dom": "^19",
+    "recharts": "^3",
+    "workbox-core": "^7.4.1",
+    "workbox-precaching": "^7.4.1",
+    "workbox-routing": "^7.4.1",
+    "zod": "^4"
+  },
+  "devDependencies": {
+    "@playwright/test": "latest",
+    "@tailwindcss/vite": "^4",
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@vitejs/plugin-react": "^5",
+    "fake-indexeddb": "^6",
+    "prettier": "^3",
+    "tailwindcss": "^4",
+    "typescript": "^5.9",
+    "vite": "^7",
+    "vite-plugin-pwa": "^1",
+    "vitest": "^4"
+  }
+}
